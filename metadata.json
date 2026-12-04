@@ -1,0 +1,6 @@
+{
+  "name": "MMD Studio",
+  "description": "Mobile-first offline MMD (.pmx/.pmd) 3D model viewer and pose editor with VMD motion, camera motion, 10 GLSL shaders, jelly jiggle physics, 60fps export, and APK source packager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

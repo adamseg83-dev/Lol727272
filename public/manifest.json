@@ -1,0 +1,18 @@
+{
+  "name": "MMD Studio — 3D Viewer & Editor",
+  "short_name": "MMD Studio",
+  "description": "Offline MMD (.pmx/.pmd) 3D model viewer, VMD motion & camera player, jelly physics, 10 GLSL shaders, and 60fps exporter.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
